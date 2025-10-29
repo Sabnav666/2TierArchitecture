@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\twotierarchitecture1\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|solutionrelative:twotierarchitecture1\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\twotierarchitecture1\\viewregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|solutionrelative:twotierarchitecture1\\viewregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|c:\\users\\sabna\\source\\repos\\twotierarchitecture1\\twotierarchitecture1\\viewregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|solutionrelative:twotierarchitecture1\\viewregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\twotierarchitecture1\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|solutionrelative:twotierarchitecture1\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\twotierarchitecture1\\dboperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53D29109-0770-42CF-ADBE-3B37604E13D0}|TwoTierArchitecture1\\TwoTierArchitecture1.csproj|solutionrelative:twotierarchitecture1\\dboperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewRegistration.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\ViewRegistration.aspx.cs",
+              "RelativeDocumentMoniker": "TwoTierArchitecture1\\ViewRegistration.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\ViewRegistration.aspx.cs",
+              "RelativeToolTip": "TwoTierArchitecture1\\ViewRegistration.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:33:02.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewRegistration.aspx",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\ViewRegistration.aspx",
+              "RelativeDocumentMoniker": "TwoTierArchitecture1\\ViewRegistration.aspx",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\ViewRegistration.aspx",
+              "RelativeToolTip": "TwoTierArchitecture1\\ViewRegistration.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-22T04:21:10.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registration.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\Registration.aspx.cs",
+              "RelativeDocumentMoniker": "TwoTierArchitecture1\\Registration.aspx.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\Registration.aspx.cs",
+              "RelativeToolTip": "TwoTierArchitecture1\\Registration.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T05:34:33.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registration.aspx",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\Registration.aspx",
+              "RelativeDocumentMoniker": "TwoTierArchitecture1\\Registration.aspx",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\Registration.aspx",
+              "RelativeToolTip": "TwoTierArchitecture1\\Registration.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-17T05:17:43.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBoperation.cs",
+              "DocumentMoniker": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\DBoperation.cs",
+              "RelativeDocumentMoniker": "TwoTierArchitecture1\\DBoperation.cs",
+              "ToolTip": "C:\\Users\\sabna\\source\\repos\\TwoTierArchitecture1\\TwoTierArchitecture1\\DBoperation.cs",
+              "RelativeToolTip": "TwoTierArchitecture1\\DBoperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:43:02.442Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
